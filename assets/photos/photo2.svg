@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Placeholder photo 2">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a1970" />
+      <stop offset="100%" stop-color="#9a42d9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g2)" />
+  <rect x="170" y="120" width="860" height="620" rx="30" fill="#ffffff1a" />
+  <text x="230" y="470" fill="#ffffff" font-family="Arial, sans-serif" font-size="104" font-weight="700">Photo 2</text>
+  <text x="230" y="545" fill="#f6dfff" font-family="Arial, sans-serif" font-size="40">Replace with a celebration memory</text>
+</svg>

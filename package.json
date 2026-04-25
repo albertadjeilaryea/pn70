@@ -1,0 +1,12 @@
+{
+  "name": "pn70",
+  "version": "1.0.0",
+  "description": "site showing count down to birthday",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
